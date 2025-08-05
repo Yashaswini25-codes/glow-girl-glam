@@ -1,0 +1,251 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: Arial;
+    border: border-box;
+}
+.logo-header{
+    height:90px;
+    background-color:#7F55B1;
+    color:white;
+    text-align: center;
+    padding-top: 30px;
+    
+}
+.navbar{
+    height:30px;
+    background-color:#9B7EBD ;
+    color:white;
+    padding-right:25px;
+    display:flex;
+    align-items:space-evenly;    
+}
+html{
+    scroll-behavior: smooth;
+}
+.border{
+    border:2px solid transparent;
+}
+.border:hover{
+    border:2px solid white;
+}
+.homebar{
+    margin-right: 20px;
+}
+.makeup-bar{
+    margin-left: 55px;
+}
+.skincare{
+    margin-left: 55px;
+}
+.fashion{
+    margin-left: 55px;
+}
+.goodies{
+    margin-left: 55px;
+}
+.accessories{
+    margin-left: 55px;
+}
+.gift{
+    margin-left: 55px;
+}
+.navbar-2{
+    height:25px;
+    
+    background-color:#8D77AB;
+    color:white;
+    display: flex;
+    
+}
+.navbar-2 p{
+    margin-right: 6rem;
+}
+.hero-image{
+    background-image:url("fashion.jpeg");
+    height:500px;
+    background-size: cover;
+}
+.shop-section{
+    display: flex; 
+   flex-wrap: wrap;
+   justify-content: space-evenly;
+    background-color:white;
+    border-top:2px solid #7F55B1;
+    color:#2c055cad;
+}
+.border:hover{
+    border: 2px solid #7F55B1;
+}
+
+.box{
+   /* border:2px solid black;*/
+    height:400px;
+    width:23%;
+    background-color:white;
+    padding:20px 0px 15px;
+    margin-top: 15px;
+}
+.box-img{
+    height:350px;
+    background-size:cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+
+}
+.box-content{
+    margin-left:1rem;
+    margin-right:1rem;
+}
+
+.about{
+    
+    color:#b61e6e;
+    font-style: italic;
+    padding-top: 100px;
+    background-color:white
+    
+}
+.about:hover{
+    @keyframes animation:alternate 2s ease-in 2s infinite normal;
+}
+.talk-to-us {
+  background-color: #fff0f9;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.talk-to-us h2 {
+  color: #d63384;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border: 2px solid #d63384;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact-form button {
+  background-color: #d63384;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #b61e6e;
+}
+.glow-stories {
+  background-color: #fff7fb;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.glow-stories h2 {
+  font-size: 2.2rem;
+  color: #d63384;
+  margin-bottom: 30px;
+}
+
+.story-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.story-card {
+  background-color: #ffeaf4;
+  border: 2px dashed #d63384;
+  border-radius: 15px;
+  padding: 20px;
+  width: 280px;
+  font-style: italic;
+  box-shadow: 2px 4px 8px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+
+.story-card:hover {
+  transform: scale(1.03);
+}
+
+.story-card h4 {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #b61e6e;
+}
+.footer {
+  background-color: #ffe4f0;
+  color: #5c004c;
+  padding: 40px 20px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-brand h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li a {
+  color: #5c004c;
+  text-decoration: none;
+  display: block;
+  margin: 5px 0;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #d63384;
+}
+
+.footer-social a {
+  margin-right: 15px;
+  font-size: 20px;
+  color: #5c004c;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #d63384;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #ffcce0;
+}
